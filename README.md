@@ -24,8 +24,8 @@
 # 进入代码目录
 cd ~/code/skills
 
-# 克隆仓库 (假设您已获得权限，或者直接使用当前目录)
-# git clone ...
+# 克隆仓库
+git clone git@github.com:cclank/flowith-image-skill.git
 cd flowith-image-skill
 ```
 
