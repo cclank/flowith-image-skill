@@ -1,0 +1,4 @@
+{
+    "canvas_url": "https://flowith.net/conv/YOUR_CANVAS_UUID_HERE",
+    "_comment": "Replace the URL above with your actual Flowith Canvas URL. Do not commit config.json to Git."
+}

@@ -1,0 +1,22 @@
+# User Data (Browser Session & Cookies)
+user_data_flowith/
+user_data/
+
+# Virtual Environment
+venv/
+.env
+
+# Generated Assets (Images)
+flowith_*.png
+debug_*.png
+*.log
+
+# Sensitive Configuration
+config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
